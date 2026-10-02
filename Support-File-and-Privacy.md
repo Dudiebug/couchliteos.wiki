@@ -49,16 +49,6 @@ Passwords, private keys, cookies, tokens, Tailscale keys and login URLs are
 removed from the logs. Your **LAN IP addresses and hardware details remain**,
 because they are needed for diagnosis.
 
-## Check it before sharing
-
-On another computer:
-
-```bash
-mkdir extracted-support
-tar -xzf couchliteos-support-*.tar.gz -C extracted-support
-find extracted-support -maxdepth 3 -type f -print
-```
-
 ## Logs on the box
 
 Logs live in `/var/log/couchliteos`. Each is trimmed to its last 5 MiB when
