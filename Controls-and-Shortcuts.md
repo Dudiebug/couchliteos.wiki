@@ -1,0 +1,102 @@
+# Controls and Shortcuts
+
+CouchLiteOS works with Xbox, PlayStation, Nintendo-style and most other
+controllers, a keyboard, or a TV remote over HDMI-CEC. **Settings > CONTROLS >
+CONTROLLER BUTTONS** shows the buttons with the names printed on *your*
+controller.
+
+## In the launcher
+
+| Controller | Keyboard | Action |
+|---|---|---|
+| A / Cross | Enter | Select, OK |
+| B / Circle | Esc | Back, cancel |
+| X (Xbox) / Triangle (PS) | F12 | On-screen keyboard (in a text field) |
+| Y (Xbox) / Square (PS) | Delete / Backspace | Delete a letter; close an app (in the Guide menu) |
+| D-pad or left stick | Arrow keys | Move (hold to keep moving) |
+| LB/L1, RB/R1, View/Select, Menu/Start | F5, F6, F7, F8 | App shortcuts, if assigned (see [Remote Desktop](Remote-Desktop#launcher-buttons)) |
+| Guide / PS button | Super (Windows) key tap, or Ctrl+Alt+H | Home: the Guide menu |
+| Hold Guide / PS for 5 s | - | Sleep (never during a game) |
+
+Nintendo pads: the kernel reports their B as "south", so B selects and A goes
+back; CONTROLLER BUTTONS shows this correctly.
+
+## Going Home
+
+Home opens the **Guide menu (ACTIVE APPLICATIONS)** over whatever is running.
+
+| How | Notes |
+|---|---|
+| Guide / PS button | Always works |
+| Hold **SELECT + START** (View + Menu) for 1.5 s | Default, for controllers without a Guide button. Not while LB or RB is held. |
+| Hold **L3 + R3** (both sticks in) for 1.5 s | Instead of SELECT+START, if you choose it |
+| Tap the **Super** key | Keyboard. During a stream or Remote Desktop the Super key goes to the remote PC; use Ctrl+Alt+H there. |
+| **Ctrl+Alt+H** | Keyboard; works during a stream or Remote Desktop session too |
+
+While SELECT+START is the Home shortcut, a quick SELECT or START tap acts when
+you release it, so starting the hold never triggers it.
+
+## The Guide menu (ACTIVE APPLICATIONS)
+
+| Row | Controls |
+|---|---|
+| Each running app | A / Cross resumes it; Y / Square closes it; X / Triangle opens the on-screen keyboard and types into it |
+| VOLUME | Left/Right change it, A / Cross mutes |
+| BRIGHTNESS | Left/Right change it (only on PCs with a built-in screen, such as laptops and iMacs) |
+| CONTROLLER MOUSE (*app*) | A / Cross turns it ON or OFF for the app in front |
+| RETURN TO MAIN LAUNCHER | Back to the home screen (apps keep running) |
+
+Press Guide again or B / Circle to close the menu.
+
+## On-screen keyboard
+
+- **In the launcher:** in any text field press **X / Triangle** (or **F12**).
+- **In a running app:** press Guide, pick the app, press **X / Triangle**. Or
+  press X / Triangle while the controller mouse is on.
+- The keyboard is a panel along the bottom of the screen; the app stays
+  visible above it.
+- Keys include SPACE, BACKSPACE, CLEAR, SHIFT, SYMBOLS, MASK/SHOW (for
+  passwords), CANCEL, **TYPE** and **TYPE + ENTER**. The text is typed into the
+  app when you choose TYPE or TYPE + ENTER.
+
+## Controller mouse (browsers and web apps)
+
+On by default in Firefox, Google Chrome and web apps you add; games and
+streaming apps keep the controller. Switch it per app in the Guide menu (the
+choice lasts until the launcher restarts).
+
+| Controller | Does |
+|---|---|
+| Left stick | Move the pointer |
+| Right stick | Scroll |
+| A / Cross | Click |
+| Y (Xbox) / Square (PS) | Right-click |
+| B / Circle | Back a page |
+| LB / RB | Page up / page down |
+| Start | Space (play/pause) |
+| Back / Select | Esc (leave full screen, close a pop-up) |
+| X / Triangle | On-screen keyboard |
+
+## Settings > CONTROLS
+
+Left/Right or A / Cross changes a row.
+
+| Row | Choices |
+|---|---|
+| HOME SHORTCUT | GUIDE OR SELECT+START (HOLD) (default), GUIDE OR L3+R3 (HOLD), GUIDE ONLY |
+| KEYBOARD HOME SHORTCUT (CTRL+ALT+H) | ON (default) / OFF. The Super key always works. |
+| CONTROLLER MOUSE SPEED | SLOW, NORMAL, FAST, VERY FAST |
+| MOUSE SPEED | SLOW, NORMAL, FAST, VERY FAST (for a real mouse or touchpad) |
+| CONTROLLER BUTTONS | The button help screen |
+
+## Brightness and volume keys
+
+Laptop and keyboard **brightness keys** change the built-in screen's
+backlight. **Volume up/down and mute** change the volume. Both work in the
+launcher and in every app, including Moonlight and Remote Desktop (they control
+this box, not the remote PC).
+
+## TV remote (HDMI-CEC)
+
+With a CEC adapter, the remote's arrows, OK and Back move around the launcher
+and reach running apps. See [First Setup](First-Setup#tv-control-hdmi-cec).
