@@ -5,7 +5,7 @@ the couch. It is based on Debian 13 and starts straight into a simple full-scree
 launcher that works with a controller or a TV remote. It is a streaming
 appliance, not a general-purpose desktop.
 
-**Current release: v0.2.4.** [Download the latest release](https://github.com/Dudiebug/couchliteos/releases/latest)
+**Current release: v0.2.7.** [Download the latest release](https://github.com/Dudiebug/couchliteos/releases/latest)
 
 ## What it does
 

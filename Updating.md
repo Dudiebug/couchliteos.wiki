@@ -43,8 +43,11 @@ installed box and where to get the new ISO.
 ### Automatic update check
 
 **Settings > CHECK FOR UPDATES** switches the background check ON or OFF.
-When ON, the box looks for a newer release once a day and tells you; when OFF,
-nothing is sent. It never installs anything by itself.
+When ON, the box looks for a newer release at every start, then every few hours
+while it stays on. When there is one, the Home screen asks once whether to open
+SOFTWARE UPDATE now (never over a running app or stream), and the SETTINGS row
+and the SOFTWARE UPDATE row keep saying UPDATE AVAILABLE. When OFF, nothing is
+sent. It never installs anything by itself.
 
 ### Good to know
 

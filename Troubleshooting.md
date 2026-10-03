@@ -26,7 +26,7 @@ support file.
 | Saved display mode not restored | The screen, cable or port changed; set it again in Settings > DISPLAY |
 | chiaki-ng black screen | [PlayStation with chiaki-ng](PlayStation-with-chiaki-ng#black-screen) |
 | Remote Desktop will not connect | [Remote Desktop](Remote-Desktop#troubleshooting) |
-| Cannot get back to the launcher | Guide / PS; hold SELECT+START 1.5 s; Ctrl+Alt+H (or your keyboard Home key) ([Controls](Controls-and-Shortcuts#going-home)) |
+| Cannot get back to the launcher | hold SELECT+START 1.5 s (Guide / PS goes to a stream); Ctrl+Alt+H (or your keyboard Home key) ([Controls](Controls-and-Shortcuts#going-home)) |
 | Tailscale offline | `couchliteos-tailscale-diagnostics`; local streaming still works |
 | USB/IP device refused | `sudo couchliteos-usbip list`; check the exact serial and the `:risky` rule ([USB/IP](USB-IP)) |
 | Support file not saved | [Support File and Privacy](Support-File-and-Privacy#where-it-can-be-saved) |

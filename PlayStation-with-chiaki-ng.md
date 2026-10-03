@@ -14,7 +14,8 @@
 4. Reboot and confirm the console is still listed (on a live USB this needs
    persistence; see [Install](Install#live-usb-or-installed)).
 
-Use **Guide / PS** to return to CouchLiteOS; close chiaki-ng from the Guide
+The PS button and touchpad go to the console. Hold **Select + Start** (Share +
+Options) for 1.5 s to return to CouchLiteOS; close chiaki-ng from the Guide
 menu.
 
 ## Limits

@@ -34,9 +34,10 @@ On a live USB without persistence the pairing is forgotten at power-off
   if needed and starts the app chosen in Settings > STREAMING > APPLICATION.
 - **MOONLIGHT** opens Moonlight's own PC and app list. It wakes the default PC
   first; if the PC does not answer, Moonlight still opens and says why.
-- Press **Guide** (or another [Home shortcut](Controls-and-Shortcuts#going-home))
-  to get back to CouchLiteOS without ending the stream; close Moonlight from
-  the Guide menu.
+- During a stream **Guide** and the PlayStation touchpad go to the gaming PC.
+  Hold **Select + Start** (View + Menu) for 1.5 s, or use another
+  [Home shortcut](Controls-and-Shortcuts#going-home), to get back to
+  CouchLiteOS without ending the stream; close Moonlight from the Guide menu.
 
 ## Settings > STREAMING
 
