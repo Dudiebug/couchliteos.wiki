@@ -63,8 +63,9 @@ Pin a connection to the home screen with **PIN TO LAUNCHER**. Then:
 ## During a session
 
 - **Guide** opens the Guide menu: A resumes the session, Y / Square closes it.
-- On a keyboard, the Super key goes to the remote PC, so use **Ctrl+Alt+H** to
-  get Home (Settings > CONTROLS can turn it off).
+- On a keyboard, use **Ctrl+Alt+H** to get Home (Settings > CONTROLS >
+  KEYBOARD HOME KEY changes it or turns it off). The Super key goes to the
+  remote PC.
 - Volume and brightness keys control this box, not the remote PC.
 - If the connection drops, it reconnects by itself.
 

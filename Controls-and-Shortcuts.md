@@ -15,7 +15,7 @@ controller.
 | Y (Xbox) / Square (PS) | Delete / Backspace | Delete a letter; close an app (in the Guide menu) |
 | D-pad or left stick | Arrow keys | Move (hold to keep moving) |
 | LB/L1, RB/R1, View/Select, Menu/Start | F5, F6, F7, F8 | App shortcuts, if assigned (see [Remote Desktop](Remote-Desktop#launcher-buttons)) |
-| Guide / PS button | Super (Windows) key tap, or Ctrl+Alt+H | Home: the Guide menu |
+| Guide / PS button | Your keyboard Home key (Ctrl+Alt+H unless you changed it) | Home: the Guide menu |
 | Hold Guide / PS for 5 s | - | Sleep (never during a game) |
 
 Nintendo pads: the kernel reports their B as "south", so B selects and A goes
@@ -30,8 +30,10 @@ Home opens the **Guide menu (ACTIVE APPLICATIONS)** over whatever is running.
 | Guide / PS button | Always works |
 | Hold **SELECT + START** (View + Menu) for 1.5 s | Default, for controllers without a Guide button. Not while LB or RB is held. |
 | Hold **L3 + R3** (both sticks in) for 1.5 s | Instead of SELECT+START, if you choose it |
-| Tap the **Super** key | Keyboard. During a stream or Remote Desktop the Super key goes to the remote PC; use Ctrl+Alt+H there. |
-| **Ctrl+Alt+H** | Keyboard; works during a stream or Remote Desktop session too |
+| **Ctrl+Alt+H** (or the key you chose) | Keyboard; works during a stream or Remote Desktop session too. Change it in Settings > CONTROLS > KEYBOARD HOME KEY. |
+
+The **Super (Windows) key does not open Home.** It goes to the app in front, like
+on any other desktop.
 
 While SELECT+START is the Home shortcut, a quick SELECT or START tap acts when
 you release it, so starting the hold never triggers it.
@@ -84,10 +86,11 @@ Left/Right or A / Cross changes a row.
 | Row | Choices |
 |---|---|
 | HOME SHORTCUT | GUIDE OR SELECT+START (HOLD) (default), GUIDE OR L3+R3 (HOLD), GUIDE ONLY |
-| KEYBOARD HOME SHORTCUT (CTRL+ALT+H) | ON (default) / OFF. The Super key always works. |
+| KEYBOARD HOME KEY | Press A / Cross or Enter, hold the keys you want, then let go. Default CTRL+ALT+H. The screen also turns it off (Y / Square or Delete) and resets it (X / Triangle or F12). A key with Super also reaches the other PC during a stream. |
 | CONTROLLER MOUSE SPEED | SLOW, NORMAL, FAST, VERY FAST |
 | MOUSE SPEED | SLOW, NORMAL, FAST, VERY FAST (for a real mouse or touchpad) |
 | CONTROLLER BUTTONS | The button help screen |
+| KEYBOARD KEYS | The keyboard help screen: Enter, Esc, arrows, F5 to F8, F12, your Home key |
 
 ## Brightness and volume keys
 

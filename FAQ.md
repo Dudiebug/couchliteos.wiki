@@ -22,8 +22,8 @@ the installer need a keyboard.
 ### My controller has no Guide button. How do I get Home?
 
 Hold SELECT + START for 1.5 seconds (the default), or switch to L3 + R3 in
-Settings > CONTROLS > HOME SHORTCUT. On a keyboard, tap Super or press
-Ctrl+Alt+H. See [Controls and Shortcuts](Controls-and-Shortcuts#going-home).
+Settings > CONTROLS > HOME SHORTCUT. On a keyboard, press
+Ctrl+Alt+H, or the key you chose in Settings > CONTROLS > KEYBOARD HOME KEY. See [Controls and Shortcuts](Controls-and-Shortcuts#going-home).
 
 ### How do I update?
 
