@@ -12,12 +12,19 @@ support file.
 |---|---|
 | USB stick does not boot | [USB does not boot](#usb-does-not-boot) |
 | Black screen, no launcher | [The screen stays black](#the-screen-stays-black-or-the-launcher-never-appears) |
+| An update broke the box | [The update broke my box](#the-update-broke-my-box) |
+| A text menu instead of the TV home screen | [The classic interface](#the-classic-interface) |
 | Moonlight stream is black | [Moonlight stream is black](#moonlight-stream-is-black) |
 | Moonlight closes right away | Check `/var/log/couchliteos/moonlight.log` |
 | Stream stutters | Settings > STREAMING > STREAM CHECK; use a cable; then SMOOTHER STREAM |
 | Gaming PC not found when pairing | It is off or asleep, Sunshine is not running, or it is on another network. Try WAKE PC, SEARCH AGAIN or ENTER ADDRESS MANUALLY. |
 | No controller input in games (Windows PC) | Install [ViGEmBus](https://github.com/nefarius/ViGEmBus/releases) on the gaming PC |
 | No sound on the TV | Settings > AUDIO: pick the HDMI/DisplayPort output. Check the TV's volume and input. |
+| Bluetooth headphones lag behind the picture | Settings > AUDIO > BLUETOOTH DELAY; wired or HDMI audio is best for fast games |
+| Microphone not heard in a Moonlight stream | Moonlight streams do not carry the microphone; Settings > AUDIO > MICROPHONE > ABOUT VOICE CHAT |
+| A game has no cover, or the wrong one | Hold Y / Square (or F9) on it for CHANGE ARTWORK ([Game Covers](Game-Covers-and-Stream-Settings)) |
+| No web browser, or LO-FI RADIO says ADD A WEB BROWSER TO PLAY | Settings > APPLICATIONS > ADD A WEB BROWSER (needs the internet) |
+| An app misbehaves after an app update | Settings > SOFTWARE UPDATE > ROLL BACK *app* |
 | No network | Plug in a cable, or Settings > NETWORK > JOIN A WI-FI NETWORK. Check `nmcli device` and `ip -4 route`. IPv6 is disabled on purpose. |
 | Wi-Fi password changed | Settings > NETWORK, choose your network again and type the new password |
 | Picture cut off at the edges | Settings > DISPLAY > SCREEN EDGES |
@@ -26,7 +33,7 @@ support file.
 | Saved display mode not restored | The screen, cable or port changed; set it again in Settings > DISPLAY |
 | chiaki-ng black screen | [PlayStation with chiaki-ng](PlayStation-with-chiaki-ng#black-screen) |
 | Remote Desktop will not connect | [Remote Desktop](Remote-Desktop#troubleshooting) |
-| Cannot get back to the launcher | hold SELECT+START 1.5 s (Guide / PS goes to a stream); Ctrl+Alt+H (or your keyboard Home key) ([Controls](Controls-and-Shortcuts#going-home)) |
+| Cannot get back to the home screen | Tap Guide / PS for the quick menu (outside a stream); hold SELECT+START 1.5 s (Guide / PS goes to a stream); Ctrl+Alt+H (or your keyboard Home key) ([Controls](Controls-and-Shortcuts#going-home)) |
 | Tailscale offline | `couchliteos-tailscale-diagnostics`; local streaming still works |
 | USB/IP device refused | `sudo couchliteos-usbip list`; check the exact serial and the `:risky` rule ([USB/IP](USB-IP)) |
 | Support file not saved | [Support File and Privacy](Support-File-and-Privacy#where-it-can-be-saved) |
@@ -90,12 +97,41 @@ capturing a black picture. Check the gaming PC:
 - Try HDR off on the PC, and the other capture method in Sunshine's
   Configuration > Advanced.
 
+## The update broke my box
+
+Every update saves the system it replaces (unless SAVE BEFORE UPDATE is off).
+
+- **The box still starts:** Settings > SOFTWARE UPDATE > **RESTORE PREVIOUS
+  VERSION**. The box restarts and puts the saved version back, with the
+  settings and pairings it had then.
+- **The box no longer starts:** show the boot menu (hold Shift on BIOS PCs, or
+  press Esc on UEFI PCs, while the box starts) and choose **CouchLiteOS:
+  restore previous version**.
+
+Only one version is kept. Details: [Updating](Updating#undo-an-update-restore-previous-version).
+
+## The classic interface
+
+A text menu instead of the TV home screen means one of two things:
+
+- **INTERFACE is set to CLASSIC.** Choose Settings > APPEARANCE > INTERFACE >
+  TV to go back.
+- **The TV interface could not start on this PC**, so the box started the
+  classic interface by itself. Everything still works there: streaming,
+  Settings, updates. If it keeps happening, [report a bug](Reporting-a-Bug)
+  with a support file.
+
+On PCs without 3D graphics the TV interface still runs, but the wave stands
+still and animations are shorter.
+
 ## No sound on the TV
 
 1. Settings > AUDIO lists every output, including ones the sound card can only
    use after switching mode. Pick the HDMI/DisplayPort one; the choice is kept.
 2. Check the TV's own volume, and that it is on the right input.
-3. `wpctl status` and `aplay -l` in TERMINAL show what the system sees.
+3. Bluetooth headphones or a speaker take the sound while they are connected;
+   it moves back when they disconnect.
+4. `wpctl status` and `aplay -l` in TERMINAL show what the system sees.
 
 ## iMac Late 2013
 

@@ -30,23 +30,39 @@ On a live USB without persistence the pairing is forgotten at power-off
 
 ## 3. Play
 
-- **STREAM *PC NAME*** at the top of the home screen: one press wakes the PC
-  if needed and starts the app chosen in Settings > STREAMING > APPLICATION.
-- **MOONLIGHT** opens Moonlight's own PC and app list. It wakes the default PC
-  first; if the PC does not answer, Moonlight still opens and says why.
+- **GAMES** on the [home screen](Home-Screen) lists the games of your paired
+  PC, the most recently played first, with their covers. Press **A / Cross** on
+  a game: CouchLiteOS wakes the PC if needed and starts the stream. With no PC
+  paired, GAMES offers **ADD A GAMING PC**; **GAMING PCS** at the end of GAMES
+  pairs, wakes and manages them.
+- Hold **X / Triangle** (or F10) on a game for its own **STREAM SETTINGS**, and
+  **Y / Square** (or F9) to change its cover. See
+  [Game Covers and Stream Settings](Game-Covers-and-Stream-Settings).
+- **MOONLIGHT** in APPS opens Moonlight's own list of gaming PCs and apps. It
+  wakes the default PC first; if the PC does not answer, Moonlight still opens
+  and says why.
+- The top of the home screen shows whether the PC is **ONLINE**, **ASLEEP**,
+  **NOT FOUND** or has **NO SUNSHINE** running.
 - During a stream **Guide** and the PlayStation touchpad go to the gaming PC.
   Hold **Select + Start** (View + Menu) for 1.5 s, or use another
   [Home shortcut](Controls-and-Shortcuts#going-home), to get back to
-  CouchLiteOS without ending the stream; close Moonlight from the Guide menu.
+  CouchLiteOS without ending the stream; close Moonlight from ACTIVE
+  APPLICATIONS. The quick menu shows the **STREAM PRESET** in use and has
+  **SHOW STATS**.
+- After the stream, Home comes back with the game you just played in focus.
+
+In the [classic interface](Themes-and-Appearance#the-classic-interface), the
+top row **STREAM *PC NAME*** wakes the PC and starts the app chosen in
+Settings > STREAMING > APPLICATION.
 
 ## Settings > STREAMING
 
 | Row | What it does |
 |---|---|
 | AUTO-STREAM AT STARTUP | Start streaming to the chosen PC whenever the box starts or wakes (after a 15-second countdown on wake) |
-| PC / APPLICATION | Which paired PC and which Sunshine app (for example Desktop) STREAM and auto-stream use |
+| PC / APPLICATION | Which paired PC and which Sunshine app (for example Desktop) auto-stream (and STREAM in the classic interface) use |
 | WAKE PC | Send a Wake-on-LAN packet. Unavailable until Moonlight has seen the PC awake once. |
-| OPTIMIZE STREAM SETTINGS | Measures the network for about ten seconds and sets Moonlight's resolution, frame rate and bitrate for your screen and network. Close Moonlight first. |
+| OPTIMIZE STREAM SETTINGS | Measures the network for about ten seconds and sets Moonlight's resolution, frame rate and bitrate for your screen and network. Close Moonlight first. Games with their own STREAM SETTINGS keep those. |
 | PAIR A / ANOTHER GAMING PC | Pair (above) |
 | STREAM CHECK | Measures the path to the gaming PC for a few seconds and says GOOD, OK or POOR, with what to change (cable, Wi-Fi band and signal, SMOOTHER STREAM) |
 | SMOOTHER STREAM (LOWER QUALITY ONE STEP) | Lowers the bitrate one step. To undo, run OPTIMIZE STREAM SETTINGS. |
@@ -54,7 +70,9 @@ On a live USB without persistence the pairing is forgotten at power-off
 
 Good starting point: 1920x1080, 60 FPS, automatic codec, full screen. Then try
 1080p120, 1440p60 and 4K60 if your screen and network allow. 4K60 is best
-effort; HDR is not supported.
+effort. For one game only, use its
+[STREAM SETTINGS](Game-Covers-and-Stream-Settings#per-game-stream-settings)
+(PERFORMANCE, BALANCED, QUALITY or CUSTOM).
 
 ## Video decoding
 
@@ -82,8 +100,8 @@ SMOOTHER STREAM.
 
 Tailscale is optional; local streaming never needs it.
 
-1. On CouchLiteOS open **TAILSCALE** (home screen or Settings) and scan the QR
-   code with a trusted phone to sign in.
+1. On CouchLiteOS open **Settings > TAILSCALE** and scan the QR code with a
+   trusted phone to sign in.
 2. Install Tailscale on the gaming PC too, and allow Sunshine's ports on its
    Tailscale interface.
 3. In Moonlight, add the PC by its Tailscale name or `100.x.y.z` address

@@ -6,7 +6,7 @@
 
 1. On the PS4 / PS5, enable Remote Play. Keep the console on the same home
    network as CouchLiteOS.
-2. Choose **CHIAKI-NG** on the home screen (or OPEN CHIAKI-NG in the Setup
+2. Choose **CHIAKI-NG** in GAMES on the home screen (or OPEN CHIAKI-NG in the Setup
    Wizard) and follow chiaki-ng's registration steps for your console and
    PlayStation account.
 3. In chiaki-ng's settings, choose Vulkan rendering and PipeWire audio. Check
@@ -15,8 +15,8 @@
    persistence; see [Install](Install#live-usb-or-installed)).
 
 The PS button and touchpad go to the console. Hold **Select + Start** (Share +
-Options) for 1.5 s to return to CouchLiteOS; close chiaki-ng from the Guide
-menu.
+Options) for 1.5 s to return to CouchLiteOS; close chiaki-ng from ACTIVE
+APPLICATIONS.
 
 ## Limits
 

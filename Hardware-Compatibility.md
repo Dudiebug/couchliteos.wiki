@@ -6,10 +6,12 @@ CouchLiteOS runs on most x86-64 PCs and Intel Macs from about 2012 on.
 
 - 64-bit (x86-64) PC or Intel Mac, UEFI or legacy BIOS boot
 - 4 GB of RAM
+- A disk of 32 GB or more to install to (recommended, so that an update can
+  keep the previous version; see [Install](Install#disk-space))
 - Wired Ethernet or a supported Wi-Fi adapter (CouchLiteOS is IPv4-only)
 - A keyboard for the boot menu and installer
 - Targets: 1080p60, 1080p120 where supported, 1440p60, and best-effort 4K60.
-  HDR is not supported.
+  HDR is not officially supported.
 
 ## Two ISOs
 

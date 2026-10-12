@@ -31,7 +31,7 @@ Fusion Drive (a separate SSD and hard disk): choose the target disk carefully.
 | Cirrus Logic audio | Supported |
 | Bluetooth | Settings > BLUETOOTH |
 | Apple keyboard | F1-F12 act as function keys (F12 opens the on-screen keyboard); hold Fn for media keys |
-| Brightness | No reports yet. When the backlight can be controlled, the brightness keys and the Guide menu's BRIGHTNESS row change it. |
+| Brightness | No reports yet. When the backlight can be controlled, the brightness keys and the quick menu's BRIGHTNESS row change it. |
 | Sensors | Shown in SYSTEM DIAGNOSTICS |
 
 To see the drivers chosen, run `/usr/libexec/couchliteos-hwdetect report` in
