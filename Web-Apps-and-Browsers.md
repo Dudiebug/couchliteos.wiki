@@ -53,7 +53,8 @@ PLAY** and opens ADD A WEB BROWSER.
 
 **Settings > APPLICATIONS > ADD COMMAND APPLICATION**: NAME, ABSOLUTE COMMAND,
 optional ARGUMENTS, RUN IN TERMINAL? and optional environment values
-(`KEY=value;OTHER=value`). The program must already be installed on the box.
+(`KEY=value;OTHER=value`). The program must already be installed on the box;
+to install one, see [Installing Your Own Programs](Installing-Your-Own-Programs).
 
 ## Manage apps
 

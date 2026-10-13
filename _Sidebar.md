@@ -16,6 +16,7 @@
 - [Remote Desktop](Remote-Desktop)
 - [Web Apps and Browsers](Web-Apps-and-Browsers)
 - [USB/IP](USB-IP)
+- [Installing Your Own Programs](Installing-Your-Own-Programs)
 - [Themes and Appearance](Themes-and-Appearance)
 
 **Hardware**

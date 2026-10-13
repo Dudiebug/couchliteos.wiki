@@ -51,9 +51,10 @@ Never port-forward Sunshine to the internet.
 
 ### Can I run Steam or a desktop?
 
-No. CouchLiteOS is a streaming appliance, not a desktop. Steam is not
-installed. You can add web apps and programs that are already installed from
-Settings > APPLICATIONS ([Web Apps and Browsers](Web-Apps-and-Browsers)).
+CouchLiteOS is a streaming appliance, not a desktop, and Steam is not
+included. You can install Steam or other programs from Flathub yourself and
+start them from APPS ([Installing Your Own Programs](Installing-Your-Own-Programs));
+they are not supported. Web apps are in [Web Apps and Browsers](Web-Apps-and-Browsers).
 
 ### Do streaming services like Disney+ work?
 
